@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.dist/
+
+# Node / Vite / React (moodtracker)
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# Secrets, environment files & local database
+.env
+*.env
+secret_key.env
+ThroughMyHeart.md
+*.db
+*.sqlite
+*.sqlite3
+
+# macOS & Editors
+.DS_Store
+*.swp
+*.swo
+.*.swp
+*.sw?
+.vscode/*
+!.vscode/extensions.json
+.idea/

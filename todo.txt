@@ -1,0 +1,12 @@
+🛡️ Production Hardening Checklist
+Rate Limiting: Add slowapi to prevent brute force:
+python
+
+123456789
+HTTPS Only: Set SECURE_COOKIES = True and redirect HTTP→HTTPS in production.
+Token Expiry: Access tokens should expire in 15-30 mins. Implement refresh tokens for longer sessions.
+Password Policy: Enforce minimum 8 chars, 1 uppercase, 1 number via Pydantic validator:
+python
+
+Log Failed Attempts: Monitor /auth/login 401 responses in OCI Logging for attack detection.
+Database Indexes: Ensure username, email, and verification_token columns have indexes for fast lookups.
